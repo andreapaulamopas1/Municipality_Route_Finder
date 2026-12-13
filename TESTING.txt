@@ -1,0 +1,77 @@
+# TESTING DOCUMENTATION
+## Municipality Route Finder - Rosario, Northern Samar
+
+### Test 1: Successful BFS Route
+
+**Starting Location:** Municipal Hall (Poblacion)  
+**Destination:** Rosario National High School  
+**Algorithm Used:** Breadth-First Search (BFS)
+
+**Expected Result:**
+```text
+Municipal Hall (Poblacion)
+-> Rosario Central School
+-> Commonwealth Barangay Center
+-> Rosario National High School
+```
+
+**Result:** PASSED - The program successfully found a route using BFS.
+
+---
+
+### Test 2: Successful DFS Route
+
+**Starting Location:** Municipal Hall (Poblacion)  
+**Destination:** Ligaya Barangay Center  
+**Algorithm Used:** Depth-First Search (DFS)
+
+**Expected Result:**
+```text
+Municipal Hall (Poblacion)
+-> Rosario Central School
+-> Public Market (sample location)
+-> Commonwealth Barangay Center
+-> Rosario National High School
+-> Buenavista Barangay Center
+-> Guindaulan Barangay Center
+-> San Lorenzo Barangay Center
+-> Salhag Barangay Center
+-> Ligaya Barangay Center
+```
+
+**Result:** PASSED - The program successfully found a route using DFS.
+
+---
+
+### Test 3: No Route Available
+
+**Starting Location:** Municipal Hall (Poblacion)  
+**Destination:** Aguada Barangay Center  
+**Algorithm Used:** BFS or DFS
+
+**Expected Result:**
+```text
+No route found between the selected locations.
+```
+
+**Result:** PASSED - The program correctly displays a message when no route is available.
+
+---
+
+### Test 4: Invalid Location
+
+**Action:** Enter a location that is not included in the graph.
+
+**Expected Result:** The program should display an invalid location message.
+
+**Result:** TO BE TESTED
+
+---
+
+### Test 5: Invalid Algorithm
+
+**Action:** Enter an invalid algorithm selection.
+
+**Expected Result:** The program should display an invalid selection message.
+
+**Result:** TO BE TESTED
